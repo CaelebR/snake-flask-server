@@ -32,15 +32,3 @@ Clone the repository:
 
 -Shut down services : docker-compose down
 
-## questions 
-What is cool about your project? 
-I think my project has a cool implementation on how using a WebAssembly engin i got a C++ game running on a web app.
-
-What AI tool(s) did you use, and for what specific tasks (e.g., prompt generation, code completion, text generation, model inference)? 
-i used claud to ask it what the bet way to get a c++ game on a web app would be and in came up with the idea us using a WebAssembly engin and i also got it to help me on the how i would what i would need in the JavaScript helper file.
-
-What did you learn by applying the code / building the project?
-I learnd how to make a filter a data based when displying as well as how to paly a c++ game on a web app
-
-What were the main technical challenges? 
-How did you solve them? The main technical problem was once again getting the c++ game tyo work on a web app and to solve this i ask claude what the best way to solve this problem was and when it told me about WebAssembly i look at example of people doing this that i found online. 
