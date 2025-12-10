@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game - Leaderboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>🐍 Snake Game</h1>
+  
+  <div id="gameWrap">
+    <canvas id="game"></canvas>
+    
+    <div id="info">
+      <div>Current Score: <span id="score">0</span></div>
+      <button id="submitScoreBtn">Submit Score to Leaderboard</button>
+      <div class="instructions">
+        ⌨️ Arrow keys to move<br>
+        R to restart
+      </div>
+    </div>
+  </div>
+
+  <div id="leaderboard">
+    <h3>Top 10 Scores</h3>
+    <div>Loading...</div>
+  </div>
+
+  <script type="module" src="/static/main.js"></script>
+</body>
+</html>

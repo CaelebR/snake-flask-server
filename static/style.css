@@ -1,0 +1,150 @@
+/* static/style.css */
+
+/* Reset and base styles */
+* { 
+  box-sizing: border-box; 
+}
+
+body { 
+  background: #000; 
+  color: #bfe; 
+  font-family: 'Courier New', monospace;
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  padding: 20px;
+  margin: 0;
+}
+
+/* Header */
+h1 {
+  color: #39ff14;
+  text-shadow: 0 0 10px #39ff14;
+  margin-bottom: 20px;
+}
+
+/* Game layout */
+#gameWrap { 
+  display: flex; 
+  gap: 30px; 
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+/* Canvas */
+canvas { 
+  background: #000; 
+  border: 4px solid #39ff14; 
+  image-rendering: pixelated;
+  display: block;
+}
+
+/* Game info sidebar */
+#info { 
+  color: #39ff14;
+  font-size: 18px;
+  min-width: 200px;
+}
+
+#info > div {
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+button { 
+  margin-top: 10px;
+  background: #39ff14;
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  width: 100%;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #2ecc11;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Leaderboard */
+#leaderboard {
+  background: #111;
+  border: 2px solid #39ff14;
+  padding: 20px;
+  min-width: 300px;
+  max-width: 500px;
+  color: #39ff14;
+}
+
+#leaderboard h3 {
+  margin-top: 0;
+  text-align: center;
+  color: #39ff14;
+  text-shadow: 0 0 5px #39ff14;
+}
+
+#leaderboard ol {
+  padding-left: 20px;
+}
+
+#leaderboard li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+#leaderboard li strong {
+  color: #fff;
+}
+
+/* Instructions */
+.instructions {
+  color: #888;
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  #gameWrap {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  #leaderboard {
+    width: 100%;
+  }
+  
+  #info {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Small screens */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+  
+  #gameWrap {
+    gap: 20px;
+  }
+  
+  canvas {
+    max-width: 100%;
+    height: auto;
+  }
+}
